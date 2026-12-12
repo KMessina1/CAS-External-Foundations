@@ -25,6 +25,13 @@ No GitHub account or private-repository authentication is required to download t
 
 ## What's New
 
+### 1.1.12
+
+- Added HStack `horizontalAlignment:` for leading, center, and trailing placement.
+- Added VStack `verticalAlignment:` for top, center, and bottom placement.
+
+Both initializers preserve the stack's existing `alignment:` and `spacing:` options.
+
 ### 1.1.11
 
 Updated for new AppStore functionality
