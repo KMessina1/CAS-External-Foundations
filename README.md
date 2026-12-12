@@ -25,6 +25,10 @@ No GitHub account or private-repository authentication is required to download t
 
 ## What's New
 
+### 1.1.13
+
+- Both stack alignment initializers use `Spacer(minLength: 0)` so the spacers can collapse fully in tight layouts.
+
 ### 1.1.12
 
 - Added HStack `horizontalAlignment:` for leading, center, and trailing placement.
